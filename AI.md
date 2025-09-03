@@ -1,0 +1,1 @@
+Cinematic control: https://wan.video/
